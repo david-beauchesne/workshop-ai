@@ -1,5 +1,7 @@
 # Reproducible research with R and AI
 
+This is David's copy of the workshop material. 
+
 Your project for the two-day workshop "Reproducible research with R and AI". You build it with Claude Code during the workshop: an analysis that runs from raw data to a manuscript draft with one command.
 
 ## Start
